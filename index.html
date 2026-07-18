@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel Bustamante | Editor de Video</title>
+    <link rel="icon" type="image/webp" href="avatar.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link href="https://cdn.jsdelivr.net/gh/vaibhav111tandon/vov.css@latest/vov.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="starfield.css">
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+    <script type="module">
+        import { animate, scroll } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm";
+        window.motion = { animate, scroll };
+    </script>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+        <div class="orb orb-5"></div>
+    </div>
+
+    <div class="stars-bg">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </div>
+
+    <nav class="navbar glass" id="navbar">
+        <div class="nav-content">
+            <a href="#" class="nav-logo">
+                <img src="avatar.webp" alt="EB" class="logo-img">
+                <span class="logo-text">Emmanuel B.</span>
+            </a>
+            <div class="animated-tabs" id="animatedTabs">
+                <div class="tabs-indicator" id="tabsIndicator"></div>
+                <a href="#inicio" class="tab-link active" data-tab="inicio">Inicio</a>
+                <a href="#sobre-mi" class="tab-link" data-tab="sobre-mi">Sobre Mi</a>
+                <a href="#habilidades" class="tab-link" data-tab="habilidades">Habilidades</a>
+                <a href="#servicios" class="tab-link" data-tab="servicios">Servicios</a>
+                <a href="#registro" class="tab-link" data-tab="registro">Registro</a>
+                <a href="#contacto" class="tab-link" data-tab="contacto">Contacto</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-futuristic-card glass animate__animated animate__fadeInUp">
+                <div class="hero-badge glass anim-float animate__animated animate__fadeInDown">
+                    <span class="badge-dot"></span>
+                    Disponible para proyectos
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line anim-reveal animate__animated animate__fadeInUp text-shine">Bienvenidos</span>
+                    <span class="title-line anim-reveal delay-1 animate__animated animate__fadeInUp text-shine">soy Emmanuel Bustamante</span>
+                    <span class="title-line gradient-text anim-reveal delay-2 animate__animated animate__fadeInUp text-shine">editor de video y motion designer</span>
+                    <video class="hero-ascii-video" autoplay loop muted playsinline poster="https://assets.21st.dev/ascii-recipes/thumbnails/user_37uTI9hlEYXnjEFWy2aLO2iI5gF/20848c4f-fc0a-41cf-a289-5234327b4539.webp">
+                        <source src="https://assets.21st.dev/ascii-recipes/videos/user_37uTI9hlEYXnjEFWy2aLO2iI5gF/b1daf54e-00f5-473f-80ad-959762c51940.mp4" type="video/mp4">
+                    </video>
+                </h1>
+                <p class="hero-subtitle anim-reveal delay-3" id="heroSubtitle">
+                    Transformo ideas en historias visuales con impacto, creatividad y una mirada cinematografica.
+                </p>
+            </div>
+            <div class="hero-cta anim-reveal delay-4 animate__animated animate__fadeInUp">
+                <a href="#contacto" class="btn btn-primary">
+                    <span>Trabajemos juntos</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#servicios" class="btn btn-glass">
+                    <span>Ver servicios</span>
+                </a>
+            </div>
+            <div class="hero-video-wrap anim-reveal delay-4b">
+                <video class="hero-intro-video" autoplay loop muted playsinline>
+                    <source src="intro.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero-stats anim-reveal delay-5 animate__animated animate__fadeInUp">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Proyectos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Clientes felices</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-label">Anos de experiencia</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator anim-float animate__animated animate__fadeInUp">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+    </header>
+
+    <section class="section" id="sobre-mi">
+        <div class="container">
+            <div class="section-header anim-reveal">
+                <span class="section-tag glass">Quien soy</span>
+                <h2 class="section-title text-shine">Sobre <span class="gradient-text">Mi</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass anim-reveal">
+                    <div class="about-avatar">
+                        <div class="avatar-ring">
+                            <div class="avatar-inner">
+                                <img src="avatar.webp" alt="Foto de Emmanuel Bustamante">
+                            </div>
+                        </div>
+                        <div class="avatar-glow"></div>
+                    </div>
+                    <h3>Emmanuel Bustamante</h3>
+                    <p class="about-role">Editor de Video & Motion Designer</p>
+                </div>
+                <div class="about-text glass anim-reveal delay-1">
+                    <p>
+                        Soy un editor de video apasionado por transformar raw footage en historias cautivadoras.
+                        Mi enfoque combina tecnica cinematografica con tendencias actuales de contenido digital
+                        para crear videos que no solo se ven increibles, sino que generan impacto.
+                    </p>
+                    <p>
+                        Ademas de la edicion de video, cuento con habilidades en motion graphics y
+                        diseno de paginas web, lo que me permite ofrecer una solucion completa para
+                        tu presencia digital.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight glass">
+                            <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#a855f7" style="width:24px;height:24px"></lord-icon>
+                            <span>Edicion Profesional</span>
+                        </div>
+                        <div class="highlight glass">
+                            <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#ec4899" style="width:24px;height:24px"></lord-icon>
+                            <span>Creatividad Sin Limites</span>
+                        </div>
+                        <div class="highlight glass">
+                            <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#06b6d4" style="width:24px;height:24px"></lord-icon>
+                            <span>Entrega Rapida</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="habilidades">
+        <div class="container">
+            <div class="section-header anim-reveal">
+                <span class="section-tag glass">Mis herramientas</span>
+                <h2 class="section-title text-shine">Habilidades & <span class="gradient-text">Software</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card glass anim-reveal" data-delay="0">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 83 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="12" fill="url(#grad1)" opacity="0.15"/>
+                            <g clip-path="url(#premiere__clip0_906_1820)">
+                                <path d="M14.5299 0H67.5214C75.5556 0 82.0513 6.49573 82.0513 14.5299V65.4701C82.0513 73.5043 75.5556 80 67.5214 80H14.5299C6.49573 80 0 73.5043 0 65.4701V14.5299C0 6.49573 6.49573 0 14.5299 0Z" fill="#00005B"/>
+                                <path d="M19.4872 56.1025V20.923C19.4872 20.6837 19.5897 20.5469 19.8291 20.5469C20.4103 20.5469 20.9573 20.5469 21.7436 20.5127C22.5641 20.4785 23.4188 20.4785 24.3419 20.4444C25.265 20.4102 26.2564 20.4102 27.3162 20.376C28.3761 20.3418 29.4017 20.3418 30.4274 20.3418C33.2308 20.3418 35.5556 20.6837 37.4701 21.4016C39.1795 21.9828 40.7521 22.9401 42.0513 24.205C43.1453 25.2991 44 26.6324 44.547 28.1025C45.0598 29.5384 45.3333 31.0085 45.3333 32.5469C45.3333 35.4871 44.6496 37.9144 43.2821 39.829C41.9145 41.7435 40 43.1794 37.7778 43.9999C35.453 44.8546 32.8889 45.1623 30.0855 45.1623C29.265 45.1623 28.718 45.1623 28.3761 45.1281C28.0342 45.0939 27.5556 45.0939 26.906 45.0939V56.0683C26.9402 56.3076 26.7692 56.5127 26.5299 56.5469C26.4957 56.5469 26.4615 56.5469 26.3932 56.5469H19.8974C19.6239 56.5469 19.4872 56.4102 19.4872 56.1025ZM26.9402 27.1452V38.6324C27.4188 38.6666 27.8633 38.7008 28.2735 38.7008H30.0855C31.4188 38.7008 32.7521 38.4956 34.0171 38.0854C35.1111 37.7777 36.0684 37.1281 36.8205 36.2734C37.5385 35.4187 37.8803 34.2563 37.8803 32.7521C37.9145 31.6922 37.641 30.6324 37.094 29.7093C36.5128 28.8204 35.6923 28.1367 34.7009 27.7606C33.4359 27.2478 32.0684 27.0427 30.6667 27.0768C29.7778 27.0768 28.9915 27.0768 28.3419 27.111C27.6581 27.0768 27.1795 27.111 26.9402 27.1452Z" fill="#9999FF"/>
+                                <path d="M50.1197 29.128H56.1026C56.4445 29.128 56.718 29.3674 56.8205 29.675C56.9231 29.9485 56.9915 30.2221 57.0257 30.5297C57.094 30.8716 57.1624 31.2477 57.1966 31.5896C57.2308 31.9656 57.265 32.3759 57.265 32.8203C58.2906 31.6238 59.5214 30.6323 60.9231 29.8802C62.4957 28.9913 64.3077 28.5468 66.1197 28.5468C66.359 28.5126 66.5641 28.6836 66.5983 28.9229C66.5983 28.9571 66.5983 28.9913 66.5983 29.0597V35.7263C66.5983 35.9998 66.4274 36.1024 66.0513 36.1024C64.8205 36.0682 63.5556 36.1708 62.359 36.4443C61.3675 36.6494 60.4103 36.9571 59.4872 37.3673C58.8376 37.675 58.2222 38.0853 57.7436 38.6323V56.0682C57.7436 56.4101 57.6069 56.5468 57.2992 56.5468H50.5641C50.2906 56.581 50.0513 56.4101 50.0171 56.1366C50.0171 56.1024 50.0171 56.034 50.0171 55.9998V37.0597C50.0171 36.2391 50.0171 35.3844 49.9829 34.4956C49.9487 33.6067 49.9487 32.7178 49.9145 31.8289C49.9145 31.0426 49.8462 30.2904 49.7778 29.5041C49.7436 29.3332 49.8462 29.1622 50.0171 29.128C50.0171 29.0938 50.0855 29.0938 50.1197 29.128Z" fill="#9999FF"/>
+                            </g>
+                            <defs>
+                                <clipPath id="premiere__clip0_906_1820">
+                                    <rect width="82.0513" height="80" fill="white"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Premiere Pro</h3>
+                    <p>Edicion profesional de video, color grading, multicam y flujo de trabajo avanzado.</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                    <span class="skill-level">Avanzado</span>
+                </div>
+                <div class="skill-card glass anim-reveal" data-delay="1">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="12" fill="url(#grad2)" opacity="0.15"/>
+                            <path d="M5 7h14v2H5V7Zm0 4h8v2H5v-2Zm0 4h14v2H5v-2Zm10-1h4v2h-4v-2Z" fill="url(#grad2)"/>
+                            <defs><linearGradient id="grad2" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#ec4899"/><stop offset="1" stop-color="#f43f5e"/></linearGradient></defs>
+                        </svg>
+                    </div>
+                    <h3>CapCut</h3>
+                    <p>Edicion rapida para redes sociales, efectos trendy, templates y contenido viral.</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    <span class="skill-level">Avanzado</span>
+                </div>
+                <div class="skill-card glass anim-reveal" data-delay="2">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="12" fill="url(#grad3)" opacity="0.15"/>
+                            <path d="M6 6h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm2 3v6h2V9H8Zm4 0v6h2V9h-2Zm4 0v2h2V9h-2Z" fill="url(#grad3)"/>
+                            <defs><linearGradient id="grad3" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+                        </svg>
+                    </div>
+                    <h3>Filmora</h3>
+                    <p>Edicion creativa con efectos avanzados, keyframing y produccion multimedia.</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    <span class="skill-level">Avanzado</span>
+                </div>
+                <div class="skill-card glass anim-reveal" data-delay="3">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="12" fill="url(#grad4)" opacity="0.15"/>
+                            <path d="M7 7h10a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm2 3v4h2v-4H9Zm4 0v4h2v-4h-2Z" fill="url(#grad4)"/>
+                            <defs><linearGradient id="grad4" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs>
+                        </svg>
+                    </div>
+                    <h3>Motion Graphics</h3>
+                    <p>Animaciones 2D, motion tracking, titulos animados y efectos visuales dinamicos.</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    <span class="skill-level">Intermedio-Avanzado</span>
+                </div>
+                <div class="skill-card glass anim-reveal" data-delay="4">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="12" fill="url(#grad5)" opacity="0.15"/>
+                            <path d="M5 16h2v-4h2v4h2v-6h2v6h2v-2h2v2h2v2H5v-2Z" fill="url(#grad5)"/>
+                            <defs><linearGradient id="grad5" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#10b981"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+                        </svg>
+                    </div>
+                    <h3>Web Design</h3>
+                    <p>Diseno y desarrollo de paginas web modernas, responsivas y con efectos visuales.</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    <span class="skill-level">Intermedio</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="servicios">
+        <div class="container">
+            <div class="section-header anim-reveal">
+                <span class="section-tag glass">Lo que ofrezco</span>
+                <h2 class="section-title text-shine">Mis <span class="gradient-text">Servicios</span></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card-wrap anim-reveal" data-delay="0">
+                    <div class="service-card-canvas">
+                        <div class="tracker tr-1"></div><div class="tracker tr-2"></div><div class="tracker tr-3"></div><div class="tracker tr-4"></div><div class="tracker tr-5"></div>
+                        <div class="tracker tr-6"></div><div class="tracker tr-7"></div><div class="tracker tr-8"></div><div class="tracker tr-9"></div><div class="tracker tr-10"></div>
+                        <div class="tracker tr-11"></div><div class="tracker tr-12"></div><div class="tracker tr-13"></div><div class="tracker tr-14"></div><div class="tracker tr-15"></div>
+                        <div class="tracker tr-16"></div><div class="tracker tr-17"></div><div class="tracker tr-18"></div><div class="tracker tr-19"></div><div class="tracker tr-20"></div>
+                        <div class="tracker tr-21"></div><div class="tracker tr-22"></div><div class="tracker tr-23"></div><div class="tracker tr-24"></div><div class="tracker tr-25"></div>
+                        <div class="service-card glass">
+                            <div class="service-number">01</div>
+                            <div class="service-icon-wrap">
+                                <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#a855f7" style="width:32px;height:32px"></lord-icon>
+                            </div>
+                            <h3>Edicion de Video</h3>
+                            <p>Edicion completa para YouTube, redes sociales, spots publicitarios y contenido corporativo. Corte, transiciones, color grading y mas.</p>
+                            <ul class="service-features">
+                                <li>YouTube & Vlogs</li>
+                                <li>Redes Sociales</li>
+                                <li>Publicidad</li>
+                                <li>Corporativo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card-wrap anim-reveal" data-delay="1">
+                    <div class="service-card-canvas">
+                        <div class="tracker tr-1"></div><div class="tracker tr-2"></div><div class="tracker tr-3"></div><div class="tracker tr-4"></div><div class="tracker tr-5"></div>
+                        <div class="tracker tr-6"></div><div class="tracker tr-7"></div><div class="tracker tr-8"></div><div class="tracker tr-9"></div><div class="tracker tr-10"></div>
+                        <div class="tracker tr-11"></div><div class="tracker tr-12"></div><div class="tracker tr-13"></div><div class="tracker tr-14"></div><div class="tracker tr-15"></div>
+                        <div class="tracker tr-16"></div><div class="tracker tr-17"></div><div class="tracker tr-18"></div><div class="tracker tr-19"></div><div class="tracker tr-20"></div>
+                        <div class="tracker tr-21"></div><div class="tracker tr-22"></div><div class="tracker tr-23"></div><div class="tracker tr-24"></div><div class="tracker tr-25"></div>
+                        <div class="service-card glass featured">
+                            <div class="service-badge">Popular</div>
+                            <div class="service-number">02</div>
+                            <div class="service-icon-wrap">
+                                <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#ec4899" style="width:32px;height:32px"></lord-icon>
+                            </div>
+                            <h3>Motion Graphics</h3>
+                            <p>Animaciones 2D/3D, logos animados, titulos cinemograficos y efectos visuales que elevan tu contenido al siguiente nivel.</p>
+                            <ul class="service-features">
+                                <li>Logos Animados</li>
+                                <li>Titulos Cinematic</li>
+                                <li>Infografias Animadas</li>
+                                <li>Transiciones Creativas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card-wrap anim-reveal" data-delay="2">
+                    <div class="service-card-canvas">
+                        <div class="tracker tr-1"></div><div class="tracker tr-2"></div><div class="tracker tr-3"></div><div class="tracker tr-4"></div><div class="tracker tr-5"></div>
+                        <div class="tracker tr-6"></div><div class="tracker tr-7"></div><div class="tracker tr-8"></div><div class="tracker tr-9"></div><div class="tracker tr-10"></div>
+                        <div class="tracker tr-11"></div><div class="tracker tr-12"></div><div class="tracker tr-13"></div><div class="tracker tr-14"></div><div class="tracker tr-15"></div>
+                        <div class="tracker tr-16"></div><div class="tracker tr-17"></div><div class="tracker tr-18"></div><div class="tracker tr-19"></div><div class="tracker tr-20"></div>
+                        <div class="tracker tr-21"></div><div class="tracker tr-22"></div><div class="tracker tr-23"></div><div class="tracker tr-24"></div><div class="tracker tr-25"></div>
+                        <div class="service-card glass">
+                            <div class="service-number">03</div>
+                            <div class="service-icon-wrap">
+                                <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#06b6d4" style="width:32px;height:32px"></lord-icon>
+                            </div>
+                            <h3>Diseno Web</h3>
+                            <p>Paginas web modernas con animaciones fluidas, diseno responsivo y estilos visuales que destacan tu marca personal o negocio.</p>
+                            <ul class="service-features">
+                                <li>Landing Pages</li>
+                                <li>Portafolios</li>
+                                <li>E-commerce</li>
+                                <li>Blogs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="registro">
+        <div class="container">
+            <div class="section-header anim-reveal">
+                <span class="section-tag glass">Unete</span>
+                <h2 class="section-title text-shine">Registro de <span class="gradient-text">Clientes</span></h2>
+                <p class="section-subtitle anim-reveal">Registrate para recibir info sobre servicios y ofertas exclusivas.</p>
+            </div>
+            <div class="register-grid">
+                <form class="register-form glass anim-reveal" id="registerForm">
+                    <div class="form-group">
+                        <input type="text" id="reg-name" placeholder=" " required>
+                        <label for="reg-name">Nombre completo</label>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="email" id="reg-email" placeholder=" " required>
+                            <label for="reg-email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="reg-phone" placeholder=" " required>
+                            <label for="reg-phone">Telefono</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select id="reg-service" required>
+                            <option value="" disabled selected>Que servicio necesitas?</option>
+                            <option value="Edicion de Video">Edicion de Video</option>
+                            <option value="Motion Graphics">Motion Graphics</option>
+                            <option value="Diseno Web">Diseno Web</option>
+                            <option value="Paquete Completo">Paquete Completo</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="reg-message" rows="3" placeholder=" " required></textarea>
+                        <label for="reg-message">Cuentalo breve</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Registrarme y enviar a WhatsApp</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contacto">
+        <div class="container">
+            <div class="section-header anim-reveal">
+                <span class="section-tag glass">Hablemos</span>
+                <h2 class="section-title text-shine">Contacto</h2>
+                <p class="section-subtitle anim-reveal">Tienes un proyecto en mente? Me encantaria escuchar tu idea.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info anim-reveal">
+                    <div class="contact-card glass">
+                        <div class="contact-icon">
+                            <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#a855f7" style="width:24px;height:24px"></lord-icon>
+                        </div>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:bustamanteemanuel707@gmail.com" class="contact-value" style="text-decoration: none; color: inherit;">
+                                bustamanteemanuel707@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass">
+                        <div class="contact-icon">
+                            <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#10b981" style="width:24px;height:24px"></lord-icon>
+                        </div>
+                        <div>
+                            <span class="contact-label">WhatsApp</span>
+                            <span class="contact-value">+57 311 433 7985</span>
+                        </div>
+                    </div>
+                    <div class="contact-card glass">
+                        <div class="contact-icon">
+                            <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#ffffff,secondary:#06b6d4" style="width:24px;height:24px"></lord-icon>
+                        </div>
+                        <div>
+                            <span class="contact-label">Ubicacion</span>
+                            <span class="contact-value">Colombia</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link glass" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="social-link glass" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                        <a href="#" class="social-link glass" aria-label="TikTok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form glass anim-reveal delay-1" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name">Tu nombre</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">Tu email</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" required>
+                            <option value="" disabled selected>Selecciona un servicio</option>
+                            <option value="video">Edicion de Video</option>
+                            <option value="motion">Motion Graphics</option>
+                            <option value="web">Diseno Web</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder=" " required></textarea>
+                        <label for="message">Cuentame tu proyecto</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Enviar mensaje</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer glass">
+        <div class="container footer-content">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <img src="avatar.webp" alt="EB" class="footer-logo-img">
+                    <p>Emmanuel Bustamante &copy; 2026. Todos los derechos reservados.</p>
+                    <p class="footer-tagline">Creando historias que importan, un frame a la vez.</p>
+                </div>
+                <div class="iso-card">
+                    <ul>
+                        <li class="iso-pro">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <a href="#" aria-label="Instagram">
+                                <svg class="svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                                <span class="text">Instagram</span>
+                            </a>
+                        </li>
+                        <li class="iso-pro">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <a href="#" aria-label="YouTube">
+                                <svg class="svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+                                </svg>
+                                <span class="text">YouTube</span>
+                            </a>
+                        </li>
+                        <li class="iso-pro">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <a href="#" aria-label="TikTok">
+                                <svg class="svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                                </svg>
+                                <span class="text">TikTok</span>
+                            </a>
+                        </li>
+                        <li class="iso-pro">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <a href="https://wa.me/573114337985" target="_blank" aria-label="WhatsApp">
+                                <svg class="svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                                </svg>
+                                <span class="text">WhatsApp</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <svg style="position:absolute;width:0;height:0" aria-hidden="true">
+        <filter id="unopaq"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 5 -1"/></filter>
+        <filter id="unopaq2"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 3 -1"/></filter>
+        <filter id="unopaq3"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 2 -0.5"/></filter>
+    </svg>
+
+    <script src="script.js"></script>
+</body>
+</html>
