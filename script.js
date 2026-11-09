@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ===== ACTIVE NAV LINK ===== */
-    const sections = document.querySelectorAll('section, header');
+    const sections = document.querySelectorAll('section, header, #ejemplos-edicion');
     const observerOptions = { rootMargin: '-30% 0px -70% 0px' };
 
     const sectionObserver = new IntersectionObserver((entries) => {
@@ -419,6 +419,139 @@ document.addEventListener('DOMContentLoaded', () => {
 
         card.addEventListener('mouseleave', () => {
             card.style.transform = 'perspective(800px) rotateY(0) rotateX(0) translateY(0)';
+        });
+    });
+
+    /* ===== VIDEO EDITING SHOWCASE ===== */
+    const videoCards = document.querySelectorAll('.video-card');
+    const filterButtons = document.querySelectorAll('.video-filter-btn');
+    const lightbox = document.getElementById('videoLightbox');
+    const lightboxVideo = document.getElementById('lightboxVideo');
+    const lightboxClose = document.getElementById('videoLightboxClose');
+    const lightboxBackdrop = document.getElementById('videoLightboxBackdrop');
+    const lightboxCategory = document.getElementById('lightboxCategory');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxDesc = document.getElementById('lightboxDesc');
+
+    function pauseAllCardVideos(exceptVideo = null) {
+        videoCards.forEach(card => {
+            const vid = card.querySelector('.portfolio-video');
+            if (vid && vid !== exceptVideo && !vid.paused) {
+                vid.pause();
+                card.classList.remove('is-playing');
+            }
+        });
+    }
+
+    videoCards.forEach(card => {
+        const video = card.querySelector('.portfolio-video');
+        const playOverlay = card.querySelector('.video-play-overlay');
+        const muteBtn = card.querySelector('.btn-mute');
+        const expandBtn = card.querySelector('.btn-expand');
+        const progressFill = card.querySelector('.video-progress-fill');
+
+        if (!video) return;
+
+        function togglePlay(e) {
+            if (e) e.stopPropagation();
+            if (video.paused) {
+                pauseAllCardVideos(video);
+                video.play().then(() => {
+                    card.classList.add('is-playing');
+                }).catch(() => {});
+            } else {
+                video.pause();
+                card.classList.remove('is-playing');
+            }
+        }
+
+        if (playOverlay) {
+            playOverlay.addEventListener('click', togglePlay);
+        }
+        video.addEventListener('click', togglePlay);
+
+        video.addEventListener('timeupdate', () => {
+            if (video.duration && progressFill) {
+                const pct = (video.currentTime / video.duration) * 100;
+                progressFill.style.width = `${pct}%`;
+            }
+        });
+
+        video.addEventListener('pause', () => {
+            card.classList.remove('is-playing');
+        });
+
+        video.addEventListener('ended', () => {
+            card.classList.remove('is-playing');
+        });
+
+        if (muteBtn) {
+            muteBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                video.muted = !video.muted;
+                card.classList.toggle('is-muted', video.muted);
+            });
+        }
+
+        if (expandBtn && lightbox && lightboxVideo) {
+            expandBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                pauseAllCardVideos();
+                const source = video.querySelector('source');
+                const srcUrl = source ? source.getAttribute('src') : video.currentSrc;
+                lightboxVideo.src = srcUrl;
+                lightboxVideo.currentTime = video.currentTime || 0;
+
+                const catEl = card.querySelector('.video-category-label');
+                const titleEl = card.querySelector('h4');
+                const descEl = card.querySelector('.video-card-body p');
+
+                if (lightboxCategory) lightboxCategory.textContent = catEl ? catEl.textContent : '';
+                if (lightboxTitle) lightboxTitle.textContent = titleEl ? titleEl.textContent : '';
+                if (lightboxDesc) lightboxDesc.textContent = descEl ? descEl.textContent : '';
+
+                lightbox.classList.add('open');
+                lightbox.setAttribute('aria-hidden', 'false');
+                lightboxVideo.play().catch(() => {});
+            });
+        }
+    });
+
+    function closeLightbox() {
+        if (!lightbox || !lightboxVideo) return;
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        lightboxVideo.pause();
+        lightboxVideo.removeAttribute('src');
+        lightboxVideo.load();
+    }
+
+    if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+    if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox && lightbox.classList.contains('open')) {
+            closeLightbox();
+        }
+    });
+
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const filter = btn.getAttribute('data-filter');
+            filterButtons.forEach(b => b.classList.toggle('active', b === btn));
+
+            videoCards.forEach(card => {
+                const category = card.getAttribute('data-category') || '';
+                const categories = category.split(/\s+/);
+                const matches = filter === 'all' || categories.includes(filter);
+                if (!matches) {
+                    const vid = card.querySelector('.portfolio-video');
+                    if (vid && !vid.paused) {
+                        vid.pause();
+                        card.classList.remove('is-playing');
+                    }
+                }
+                card.classList.toggle('hidden-card', !matches);
+            });
         });
     });
 

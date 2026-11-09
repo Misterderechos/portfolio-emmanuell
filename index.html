@@ -45,6 +45,7 @@
                 <a href="#inicio" class="tab-link active" data-tab="inicio">Inicio</a>
                 <a href="#sobre-mi" class="tab-link" data-tab="sobre-mi">Sobre Mi</a>
                 <a href="#habilidades" class="tab-link" data-tab="habilidades">Habilidades</a>
+                <a href="#ejemplos-edicion" class="tab-link" data-tab="ejemplos-edicion">Portafolio</a>
                 <a href="#servicios" class="tab-link" data-tab="servicios">Servicios</a>
                 <a href="#registro" class="tab-link" data-tab="registro">Registro</a>
                 <a href="#contacto" class="tab-link" data-tab="contacto">Contacto</a>
@@ -124,7 +125,7 @@
                     <div class="about-avatar">
                         <div class="avatar-ring">
                             <div class="avatar-inner">
-                                <img src="avatar.webp" alt="Foto de Emmanuel Bustamante">
+                                <img src="perfil.jpg" alt="Foto de Emmanuel Bustamante">
                             </div>
                         </div>
                         <div class="avatar-glow"></div>
@@ -243,6 +244,258 @@
                     <span class="skill-level">Intermedio</span>
                 </div>
             </div>
+
+            <!-- EJEMPLOS DE EDICION DE VIDEO -->
+            <div class="video-showcase" id="ejemplos-edicion">
+                <div class="section-header video-showcase-header anim-reveal">
+                    <span class="section-tag glass">Portafolio en Accion</span>
+                    <h3 class="video-showcase-title text-shine">Ejemplos de <span class="gradient-text">Edicion de Video</span></h3>
+                    <p class="section-subtitle">Muestras reales de edicion profesional, cortes ritmicos, color grading cinematografico y motion graphics.</p>
+                </div>
+
+                <div class="video-filters anim-reveal" id="videoFilters">
+                    <button class="video-filter-btn active" data-filter="all">Todos (6)</button>
+                    <button class="video-filter-btn" data-filter="automotriz">Automotriz &amp; Comercial</button>
+                    <button class="video-filter-btn" data-filter="motion">Motion &amp; Retencion</button>
+                    <button class="video-filter-btn" data-filter="social">Redes Sociales</button>
+                </div>
+
+                <div class="video-examples-grid" id="videoExamplesGrid">
+                    <!-- Video 1: Kia K3 4K -->
+                    <article class="video-card glass anim-reveal" data-category="automotriz">
+                        <div class="video-player-wrap">
+                            <video class="portfolio-video" preload="metadata" loop playsinline poster="videos/thumb-kia.jpg">
+                                <source src="videos/carsistem-kia.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-badges">
+                                <span class="video-badge badge-accent">4K 60fps</span>
+                                <span class="video-badge badge-duration">01:05</span>
+                            </div>
+                            <button class="video-play-overlay" aria-label="Reproducir video">
+                                <span class="play-btn-circle">
+                                    <svg class="icon-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                                    <svg class="icon-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                                </span>
+                            </button>
+                            <div class="video-Quick-actions">
+                                <button class="video-action-btn btn-mute" aria-label="Silenciar o activar audio" title="Audio">
+                                    <svg class="icon-vol-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <svg class="icon-vol-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                                </button>
+                                <button class="video-action-btn btn-expand" aria-label="Pantalla completa" title="Ampliar">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                                </button>
+                            </div>
+                            <div class="video-progress-bar"><div class="video-progress-fill"></div></div>
+                        </div>
+                        <div class="video-card-body">
+                            <span class="video-category-label">Comercial Automotriz</span>
+                            <h4>Car System &mdash; Kia K3 Vibrant</h4>
+                            <p>Edicion en ultra alta definicion destacando iluminacion de estudio, detalles de acabado y transiciones fluidas.</p>
+                            <div class="video-tech-tags">
+                                <span>Premiere Pro</span>
+                                <span>Color Grading</span>
+                                <span>4K 60fps</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Video 2: Mercedes GLC 300 -->
+                    <article class="video-card glass anim-reveal" data-category="automotriz">
+                        <div class="video-player-wrap">
+                            <video class="portfolio-video" preload="metadata" loop playsinline poster="videos/thumb-mercedes.jpg">
+                                <source src="videos/mercedes-glc300.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-badges">
+                                <span class="video-badge badge-accent">Cine Look</span>
+                                <span class="video-badge badge-duration">00:55</span>
+                            </div>
+                            <button class="video-play-overlay" aria-label="Reproducir video">
+                                <span class="play-btn-circle">
+                                    <svg class="icon-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                                    <svg class="icon-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                                </span>
+                            </button>
+                            <div class="video-Quick-actions">
+                                <button class="video-action-btn btn-mute" aria-label="Silenciar o activar audio" title="Audio">
+                                    <svg class="icon-vol-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <svg class="icon-vol-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                                </button>
+                                <button class="video-action-btn btn-expand" aria-label="Pantalla completa" title="Ampliar">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                                </button>
+                            </div>
+                            <div class="video-progress-bar"><div class="video-progress-fill"></div></div>
+                        </div>
+                        <div class="video-card-body">
+                            <span class="video-category-label">Cinematografico</span>
+                            <h4>Mercedes-Benz GLC 300 Showcase</h4>
+                            <p>Atmosfera cinematografica con revelado de luces, etalonaje de alto contraste y sincronizacion musical.</p>
+                            <div class="video-tech-tags">
+                                <span>Premiere Pro</span>
+                                <span>Luts &amp; Color</span>
+                                <span>Sound Design</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Video 3: Proceso Carro -->
+                    <article class="video-card glass anim-reveal" data-category="automotriz">
+                        <div class="video-player-wrap">
+                            <video class="portfolio-video" preload="metadata" loop playsinline poster="videos/thumb-carro.jpg">
+                                <source src="videos/carro.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-badges">
+                                <span class="video-badge badge-accent">Full HD</span>
+                                <span class="video-badge badge-duration">00:20</span>
+                            </div>
+                            <button class="video-play-overlay" aria-label="Reproducir video">
+                                <span class="play-btn-circle">
+                                    <svg class="icon-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                                    <svg class="icon-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                                </span>
+                            </button>
+                            <div class="video-Quick-actions">
+                                <button class="video-action-btn btn-mute" aria-label="Silenciar o activar audio" title="Audio">
+                                    <svg class="icon-vol-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <svg class="icon-vol-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                                </button>
+                                <button class="video-action-btn btn-expand" aria-label="Pantalla completa" title="Ampliar">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                                </button>
+                            </div>
+                            <div class="video-progress-bar"><div class="video-progress-fill"></div></div>
+                        </div>
+                        <div class="video-card-body">
+                            <span class="video-category-label">Reel Automotriz</span>
+                            <h4>Proceso de Restauracion &amp; Detailing</h4>
+                            <p>Edicion dinamica de antes y despues con cortes al ritmo, speed ramps y enfoque en el detalle tecnico.</p>
+                            <div class="video-tech-tags">
+                                <span>CapCut Pro</span>
+                                <span>Speed Ramp</span>
+                                <span>Cortes Ritmicos</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Video 4: Motion Retention -->
+                    <article class="video-card glass anim-reveal" data-category="motion">
+                        <div class="video-player-wrap">
+                            <video class="portfolio-video" preload="metadata" loop playsinline poster="videos/thumb-motion.jpg">
+                                <source src="videos/motion-retention.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-badges">
+                                <span class="video-badge badge-accent">Motion FX</span>
+                                <span class="video-badge badge-duration">00:14</span>
+                            </div>
+                            <button class="video-play-overlay" aria-label="Reproducir video">
+                                <span class="play-btn-circle">
+                                    <svg class="icon-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                                    <svg class="icon-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                                </span>
+                            </button>
+                            <div class="video-Quick-actions">
+                                <button class="video-action-btn btn-mute" aria-label="Silenciar o activar audio" title="Audio">
+                                    <svg class="icon-vol-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <svg class="icon-vol-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                                </button>
+                                <button class="video-action-btn btn-expand" aria-label="Pantalla completa" title="Ampliar">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                                </button>
+                            </div>
+                            <div class="video-progress-bar"><div class="video-progress-fill"></div></div>
+                        </div>
+                        <div class="video-card-body">
+                            <span class="video-category-label">Motion Graphics</span>
+                            <h4>Hook Visual &amp; Retencion de Audiencia</h4>
+                            <p>Composicion visual animada, tipografia cinetica y efectos de movimiento para maximizar la retencion.</p>
+                            <div class="video-tech-tags">
+                                <span>Motion Graphics</span>
+                                <span>Keyframing</span>
+                                <span>Visual Hook</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Video 5: Social Reel -->
+                    <article class="video-card glass anim-reveal" data-category="social">
+                        <div class="video-player-wrap">
+                            <video class="portfolio-video" preload="metadata" loop playsinline poster="videos/thumb-social.jpg">
+                                <source src="videos/social-reel.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-badges">
+                                <span class="video-badge badge-accent">Social Reel</span>
+                                <span class="video-badge badge-duration">01:01</span>
+                            </div>
+                            <button class="video-play-overlay" aria-label="Reproducir video">
+                                <span class="play-btn-circle">
+                                    <svg class="icon-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                                    <svg class="icon-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                                </span>
+                            </button>
+                            <div class="video-Quick-actions">
+                                <button class="video-action-btn btn-mute" aria-label="Silenciar o activar audio" title="Audio">
+                                    <svg class="icon-vol-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <svg class="icon-vol-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                                </button>
+                                <button class="video-action-btn btn-expand" aria-label="Pantalla completa" title="Ampliar">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                                </button>
+                            </div>
+                            <div class="video-progress-bar"><div class="video-progress-fill"></div></div>
+                        </div>
+                        <div class="video-card-body">
+                            <span class="video-category-label">Redes Sociales</span>
+                            <h4>Edicion Dinamica para Creadores</h4>
+                            <p>Narrativa agil en formato vertical 9:16 optimizada para Instagram Reels, TikTok y YouTube Shorts.</p>
+                            <div class="video-tech-tags">
+                                <span>CapCut</span>
+                                <span>Filmora</span>
+                                <span>Reels &amp; TikTok</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Video 6: Antes y Despues Breakdown Timeline -->
+                    <article class="video-card glass anim-reveal" data-category="motion social">
+                        <div class="video-player-wrap">
+                            <video class="portfolio-video" preload="metadata" loop playsinline poster="videos/thumb-motion-2.jpg">
+                                <source src="videos/klickpin-edit-2.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-badges">
+                                <span class="video-badge badge-accent">Antes / Despues</span>
+                                <span class="video-badge badge-duration">00:40</span>
+                            </div>
+                            <button class="video-play-overlay" aria-label="Reproducir video">
+                                <span class="play-btn-circle">
+                                    <svg class="icon-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                                    <svg class="icon-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                                </span>
+                            </button>
+                            <div class="video-Quick-actions">
+                                <button class="video-action-btn btn-mute" aria-label="Silenciar o activar audio" title="Audio">
+                                    <svg class="icon-vol-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    <svg class="icon-vol-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                                </button>
+                                <button class="video-action-btn btn-expand" aria-label="Pantalla completa" title="Ampliar">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                                </button>
+                            </div>
+                            <div class="video-progress-bar"><div class="video-progress-fill"></div></div>
+                        </div>
+                        <div class="video-card-body">
+                            <span class="video-category-label">Breakdown &amp; Timeline</span>
+                            <h4>Antes y Despues &mdash; Edicion Multicapa</h4>
+                            <p>Comparativa en tiempo real del material crudo frente al resultado final con timeline de Premiere Pro, animaciones y SFX.</p>
+                            <div class="video-tech-tags">
+                                <span>Premiere Pro</span>
+                                <span>After Effects</span>
+                                <span>SFX &amp; Capas</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -273,6 +526,10 @@
                                 <li>Publicidad</li>
                                 <li>Corporativo</li>
                             </ul>
+                            <a href="#ejemplos-edicion" class="service-examples-link">
+                                <span>Ver ejemplos de edicion</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -521,6 +778,24 @@
         <filter id="unopaq2"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 3 -1"/></filter>
         <filter id="unopaq3"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 2 -0.5"/></filter>
     </svg>
+
+    <!-- LIGHTBOX DE VIDEO -->
+    <div class="video-lightbox" id="videoLightbox" aria-hidden="true">
+        <div class="video-lightbox-backdrop" id="videoLightboxBackdrop"></div>
+        <div class="video-lightbox-content glass">
+            <button class="video-lightbox-close" id="videoLightboxClose" aria-label="Cerrar reproductor">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="video-lightbox-player">
+                <video id="lightboxVideo" controls playsinline></video>
+            </div>
+            <div class="video-lightbox-info">
+                <span class="video-category-label" id="lightboxCategory"></span>
+                <h4 id="lightboxTitle"></h4>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
