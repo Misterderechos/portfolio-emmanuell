@@ -1,13 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
     const { animate, scroll } = window.motion || {};
-    const aboutSection = document.getElementById('sobre-mi');
-
-    if (!window.location.hash && aboutSection) {
-        setTimeout(() => {
-            const targetY = aboutSection.getBoundingClientRect().top + window.scrollY - 110;
-            window.scrollTo({ top: targetY, behavior: 'smooth' });
-        }, 800);
-    }
 
     if (animate) {
         animate('.hero-badge', { opacity: [0, 1], y: [20, 0] }, { duration: 0.8, delay: 0.1 });
@@ -257,14 +249,23 @@ document.addEventListener('DOMContentLoaded', () => {
     if (form) {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
+            const name = document.getElementById('name')?.value.trim() || '';
+            const email = document.getElementById('email')?.value.trim() || '';
+            const service = document.getElementById('service')?.value || '';
+            const message = document.getElementById('message')?.value.trim() || '';
+            const waMsg = encodeURIComponent(
+                `Hola Emmanuel, te contacto desde tu portafolio.\n\n` +
+                `*Nombre:* ${name}\n*Email:* ${email}\n*Servicio:* ${service}\n*Mensaje:* ${message}`
+            );
+            window.open(`https://wa.me/573114337985?text=${waMsg}`, '_blank');
             form.innerHTML = `
                 <div class="form-success">
                     <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
                         <polyline points="22 4 12 14.01 9 11.01"/>
                     </svg>
-                    <h3>Mensaje enviado!</h3>
-                    <p>Gracias por contactarme. Te responderé pronto.</p>
+                    <h3>¡Mensaje listo en WhatsApp!</h3>
+                    <p>Gracias por escribirme. Te responderé muy pronto.</p>
                 </div>
             `;
         });
